@@ -4,12 +4,12 @@
     "mollulog": {
       "name": "몰루로그",
       "url": "https://mollulog.net/futures",
-      "count": 140
+      "count": 146
     },
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 4
+      "count": 5
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -325,6 +325,18 @@
       "source": "몰루로그"
     },
     {
+      "date": "2026-03-10",
+      "title": "03/10 (수) 102일 후",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-03-10",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2026-03-23",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
@@ -333,6 +345,18 @@
     {
       "date": "2026-03-23",
       "title": "이벤트 · 03/09 ~ 03/23 · 보물찾기",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-04-05",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-04-05",
+      "title": "제약해제결전 · 03/10 ~ 04/05",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -853,7 +877,19 @@
       "source": "몰루로그"
     },
     {
+      "date": "2027-03-10",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-03-23",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-04-05",
       "title": "메인 이벤트",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
@@ -885,6 +921,12 @@
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=19902171&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
+    },
+    {
+      "title": "페스 선택권 누구한테 써야하나요?",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=19943970&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
     }
   ],
   "source_counts": {
@@ -897,7 +939,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-11-28T06:58:31+00:00",
+  "updatedAt": "2026-11-28T16:05:59+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
