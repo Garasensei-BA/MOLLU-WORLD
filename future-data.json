@@ -4,12 +4,12 @@
     "mollulog": {
       "name": "몰루로그",
       "url": "https://mollulog.net/futures",
-      "count": 146
+      "count": 147
     },
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 5
+      "count": 4
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -361,6 +361,12 @@
       "source": "몰루로그"
     },
     {
+      "date": "2026-09-04",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2026-10-28",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
@@ -410,7 +416,7 @@
     },
     {
       "date": "2026-11-29",
-      "title": "캠페인 · 11/27 ~ 11/29 · 16 시간 남음",
+      "title": "캠페인 · 11/27 ~ 11/29 · 7 시간 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -921,12 +927,6 @@
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=19902171&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
-    },
-    {
-      "title": "무과금으로 갈거라 청휘석 아끼는 중인데 뽑기 일정 평가좀",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=19946544&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
     }
   ],
   "source_counts": {
@@ -939,7 +939,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-11-29T03:15:07+00:00",
+  "updatedAt": "2026-11-29T12:11:45+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
