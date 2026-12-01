@@ -9,7 +9,7 @@
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 4
+      "count": 6
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -110,7 +110,7 @@
     },
     {
       "date": "2026-01-25",
-      "title": "종합전술시험 · 01/19 ~ 01/25 · 확정",
+      "title": "종합전술시험 · 01/19 ~ 01/25",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -254,7 +254,7 @@
     },
     {
       "date": "2026-03-01",
-      "title": "종합전술시험 · 02/23 ~ 03/01 · 확정",
+      "title": "종합전술시험 · 02/23 ~ 03/01",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -278,7 +278,7 @@
     },
     {
       "date": "2026-03-02",
-      "title": "미니 스토리 · 03/02 공개 · 확정",
+      "title": "미니 스토리 · 03/02 공개",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -662,7 +662,7 @@
     },
     {
       "date": "2026-12-28",
-      "title": "종합전술시험 · 12/22 ~ 12/28 · 확정",
+      "title": "종합전술시험 · 12/22 ~ 12/28",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -698,7 +698,7 @@
     },
     {
       "date": "2026-12-29",
-      "title": "미니 스토리 · 12/29 공개 · 확정",
+      "title": "미니 스토리 · 12/29 공개",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -857,20 +857,32 @@
       ]
     },
     {
-      "title": "현재 진행중 / 진행 예정 이벤트 모음글",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=12033833&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
       "title": "개최중 이벤트, 총력·대결·제결전, 종전시 정보글 모음",
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=16152255&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     },
     {
+      "title": "현재 진행중 / 진행 예정 이벤트 모음글",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=12033833&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
       "title": "복각 『팬데믹 해저드 ~기적의 팬케이크~』 이벤트 종합 가이드",
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=19902171&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
+      "title": "대결전 끝났어요",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=19975319&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
+      "title": "빨리 미래시에 뽑고 싶은 학생이 많구나",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=19975287&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     }
@@ -885,7 +897,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-01T02:41:36+00:00",
+  "updatedAt": "2026-12-01T20:39:16+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
