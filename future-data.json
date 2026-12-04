@@ -416,7 +416,7 @@
     },
     {
       "date": "2026-12-04",
-      "title": "캠페인 · 11/30 ~ 12/04 · 10 시간 남음",
+      "title": "캠페인 · 11/30 ~ 12/04 · 1 시간 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -875,14 +875,14 @@
       "dates": []
     },
     {
-      "title": "제약해제결전 성적 150% 달성",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=19999268&page=1",
+      "title": "아 총력전 안 했다",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20002522&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     },
     {
-      "title": "아 픽업 포인트 한정, 통상, 패스 전부 다름?",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=19999239&page=1",
+      "title": "아케미 페스 인권 서폿으로 실장하면 어떻게 됨?",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20002516&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     }
@@ -897,7 +897,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-04T09:48:48+00:00",
+  "updatedAt": "2026-12-04T18:49:39+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
