@@ -4,7 +4,7 @@
     "mollulog": {
       "name": "몰루로그",
       "url": "https://mollulog.net/futures",
-      "count": 137
+      "count": 142
     },
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
@@ -337,6 +337,30 @@
       "source": "몰루로그"
     },
     {
+      "date": "2026-03-16",
+      "title": "03/16 (화) 101일 후",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-03-16",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-03-22",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-03-22",
+      "title": "총력전 · 03/16 ~ 03/22",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2026-03-23",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
@@ -357,12 +381,6 @@
     {
       "date": "2026-04-05",
       "title": "제약해제결전 · 03/10 ~ 04/05",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-05-04",
-      "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -829,6 +847,18 @@
       "source": "몰루로그"
     },
     {
+      "date": "2027-03-16",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-03-22",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-03-23",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
@@ -869,8 +899,8 @@
       "dates": []
     },
     {
-      "title": "아카이브 이제 픽업 뭐로 하면 좋지",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20003434&page=1",
+      "title": "아 시발 이벤트 뭐임?",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483924",
       "source": "블루 아카이브 갤러리",
       "dates": []
     }
@@ -885,7 +915,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-05T01:37:20+00:00",
+  "updatedAt": "2026-12-05T09:46:25+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
