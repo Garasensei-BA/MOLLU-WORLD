@@ -9,7 +9,7 @@
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 8
+      "count": 7
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -434,7 +434,7 @@
     },
     {
       "date": "2026-12-07",
-      "title": "대결전 · 12/01 ~ 12/07 · 15 시간 남음",
+      "title": "대결전 · 12/01 ~ 12/07 · 3 시간 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -452,19 +452,19 @@
     },
     {
       "date": "2026-12-07",
-      "title": "제약해제결전 · 11/11 ~ 12/07 · 15 시간 남음",
+      "title": "제약해제결전 · 11/11 ~ 12/07 · 3 시간 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
     {
       "date": "2026-12-07",
-      "title": "캠페인 · 11/30 ~ 12/07 · 15 시간 남음",
+      "title": "캠페인 · 11/30 ~ 12/07 · 3 시간 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
     {
       "date": "2026-12-07",
-      "title": "캠페인 · 12/04 ~ 12/07 · 15 시간 남음",
+      "title": "캠페인 · 12/04 ~ 12/07 · 3 시간 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -476,7 +476,7 @@
     },
     {
       "date": "2026-12-08",
-      "title": "메인 스토리 · 12/08 공개",
+      "title": "메인 스토리 · 12/08 공개 · 확정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -506,7 +506,7 @@
     },
     {
       "date": "2026-12-09",
-      "title": "제약해제결전 · 12/09 ~ 01/04",
+      "title": "제약해제결전 · 12/09 ~ 01/04 · 확정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -608,7 +608,7 @@
     },
     {
       "date": "2026-12-21",
-      "title": "총력전 · 12/15 ~ 12/21",
+      "title": "총력전 · 12/15 ~ 12/21 · 확정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -644,7 +644,7 @@
     },
     {
       "date": "2026-12-22",
-      "title": "이벤트 · 12/08 ~ 12/22 · 보물찾기",
+      "title": "이벤트 · 12/08 ~ 12/22 · 보물찾기 · 확정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -861,6 +861,12 @@
   ],
   "evidence": [
     {
+      "title": "현재 진행중 / 진행 예정 이벤트 모음글",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=12033833&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
       "title": "블루 아카이브 미래시 정보 [11/26]",
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=16393499&page=1",
       "source": "블루 아카이브 갤러리",
@@ -875,38 +881,26 @@
       "dates": []
     },
     {
-      "title": "현재 진행중 / 진행 예정 이벤트 모음글",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=12033833&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
       "title": "복각 『팬데믹 해저드 ~기적의 팬케이크~』 이벤트 종합 가이드",
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=19902171&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     },
     {
-      "title": "솔직히 200뽑 페스선택권 앞으로 페스마다 해줘도 될듯",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20019491&page=1",
+      "title": "내일 점검이군",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20026456&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     },
     {
-      "title": "복각 이벤트가 기대되긴 처음이네",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20019488&page=1",
+      "title": "이번 대결전 침수 안당하면 첫플레인데",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20026454&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     },
     {
-      "title": "둠스데이 내한 이벤트 선물 ㄹㅇ 센스 좋네",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20019483&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
-      "title": "저번페스가 유입하기 진짜 좋은 타이밍이긴 했는듯",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20019470&page=1",
+      "title": "대결전이 진짜 in100이랑 그 바로 아랫단이랑 난이도가 천지차이구나",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20026450&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     }
@@ -921,7 +915,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-07T04:38:09+00:00",
+  "updatedAt": "2026-12-07T16:20:16+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
