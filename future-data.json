@@ -4,12 +4,12 @@
     "mollulog": {
       "name": "몰루로그",
       "url": "https://mollulog.net/futures",
-      "count": 136
+      "count": 139
     },
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 4
+      "count": 6
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -50,7 +50,7 @@
     },
     {
       "date": "2026-01-06",
-      "title": "01/06 (수) 29일 후",
+      "title": "01/06 (수) 28일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -62,7 +62,7 @@
     },
     {
       "date": "2026-01-12",
-      "title": "01/12 (화) 35일 후",
+      "title": "01/12 (화) 34일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -116,7 +116,7 @@
     },
     {
       "date": "2026-01-26",
-      "title": "01/26 (화) 49일 후",
+      "title": "01/26 (화) 48일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -140,7 +140,7 @@
     },
     {
       "date": "2026-02-02",
-      "title": "02/02 (화) 56일 후",
+      "title": "02/02 (화) 55일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -194,7 +194,7 @@
     },
     {
       "date": "2026-02-10",
-      "title": "02/10 (수) 64일 후",
+      "title": "02/10 (수) 63일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -206,7 +206,7 @@
     },
     {
       "date": "2026-02-16",
-      "title": "02/16 (화) 70일 후",
+      "title": "02/16 (화) 69일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -260,7 +260,7 @@
     },
     {
       "date": "2026-03-02",
-      "title": "03/02 (화) 84일 후",
+      "title": "03/02 (화) 83일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -326,7 +326,7 @@
     },
     {
       "date": "2026-03-10",
-      "title": "03/10 (수) 92일 후",
+      "title": "03/10 (수) 91일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -338,7 +338,7 @@
     },
     {
       "date": "2026-03-16",
-      "title": "03/16 (화) 98일 후",
+      "title": "03/16 (화) 97일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -379,8 +379,20 @@
       "source": "몰루로그"
     },
     {
+      "date": "2026-03-29",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-03-29",
+      "title": "종합전술시험 · 03/23 ~ 03/29",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2026-03-30",
-      "title": "03/30 (화) 112일 후",
+      "title": "03/30 (화) 111일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -411,6 +423,12 @@
     {
       "date": "2026-04-06",
       "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-04-06",
+      "title": "미니 스토리 · 03/30 ~ 04/06",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -458,25 +476,19 @@
     },
     {
       "date": "2026-12-09",
-      "title": "12/09 (수) 1일 후",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-12-09",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
     {
       "date": "2026-12-09",
-      "title": "제약해제결전 · 12/09 ~ 01/04 · 확정",
+      "title": "제약해제결전 · 12/09 ~ 01/04 · 26 일 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
     {
       "date": "2026-12-11",
-      "title": "12/11 (금) 3일 후",
+      "title": "12/11 (금) 2일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -512,13 +524,13 @@
     },
     {
       "date": "2026-12-14",
-      "title": "캠페인 · 12/07 ~ 12/14 · 6 일 남음",
+      "title": "캠페인 · 12/07 ~ 12/14 · 5 일 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
     {
       "date": "2026-12-15",
-      "title": "12/15 (화) 7일 후",
+      "title": "12/15 (화) 6일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -530,7 +542,7 @@
     },
     {
       "date": "2026-12-18",
-      "title": "12/18 (금) 10일 후",
+      "title": "12/18 (금) 9일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -560,7 +572,7 @@
     },
     {
       "date": "2026-12-21",
-      "title": "12/21 (월) 13일 후",
+      "title": "12/21 (월) 12일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -584,7 +596,7 @@
     },
     {
       "date": "2026-12-22",
-      "title": "12/22 (화) 14일 후",
+      "title": "12/22 (화) 13일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -608,13 +620,13 @@
     },
     {
       "date": "2026-12-22",
-      "title": "이벤트 · 12/08 ~ 12/22 · 14 일 남음 · 보물찾기",
+      "title": "이벤트 · 12/08 ~ 12/22 · 13 일 남음 · 보물찾기",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
     {
       "date": "2026-12-28",
-      "title": "12/28 (월) 20일 후",
+      "title": "12/28 (월) 19일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -644,7 +656,7 @@
     },
     {
       "date": "2026-12-29",
-      "title": "12/29 (화) 21일 후",
+      "title": "12/29 (화) 20일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -817,6 +829,12 @@
       "source": "몰루로그"
     },
     {
+      "date": "2027-03-29",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-03-30",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
@@ -861,6 +879,18 @@
       "dates": [
         "2026-11-26"
       ]
+    },
+    {
+      "title": "머야 일섭 실내호드 한번더했어?",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20039648&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
+      "title": "일섭 6주년 언제지",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20039621&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
     }
   ],
   "source_counts": {
@@ -873,7 +903,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-08T17:09:31+00:00",
+  "updatedAt": "2026-12-09T02:45:03+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
