@@ -9,7 +9,7 @@
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 6
+      "count": 5
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -881,14 +881,8 @@
       ]
     },
     {
-      "title": "머야 일섭 실내호드 한번더했어?",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20039648&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
-      "title": "일섭 6주년 언제지",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20039621&page=1",
+      "title": "이번 오디세이아 이벤트 브금 뭔가 이탈리아 분위기 같다",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20044983&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     }
@@ -903,7 +897,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-09T02:45:03+00:00",
+  "updatedAt": "2026-12-09T16:07:59+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
