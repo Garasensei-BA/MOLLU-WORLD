@@ -4,12 +4,12 @@
     "mollulog": {
       "name": "몰루로그",
       "url": "https://mollulog.net/futures",
-      "count": 140
+      "count": 139
     },
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 6
+      "count": 4
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -440,12 +440,6 @@
     },
     {
       "date": "2026-10-28",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-11-04",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
@@ -885,18 +879,6 @@
       "dates": [
         "2026-11-26"
       ]
-    },
-    {
-      "title": "일섭할배들아 수영복 카스미 <- 안뽑아도댐?",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20047870&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
-      "title": "아......... 이벤트가 정말 너무한다 ㅠㅠ(모르는사람 꿀팁줌)",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486015",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
     }
   ],
   "source_counts": {
@@ -909,7 +891,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-10T06:18:34+00:00",
+  "updatedAt": "2026-12-10T23:11:33+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
