@@ -9,7 +9,7 @@
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 4
+      "count": 8
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -50,7 +50,7 @@
     },
     {
       "date": "2026-01-06",
-      "title": "01/06 (수) 25일 후",
+      "title": "01/06 (수) 24일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -62,7 +62,7 @@
     },
     {
       "date": "2026-01-12",
-      "title": "01/12 (화) 31일 후",
+      "title": "01/12 (화) 30일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -116,7 +116,7 @@
     },
     {
       "date": "2026-01-26",
-      "title": "01/26 (화) 45일 후",
+      "title": "01/26 (화) 44일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -140,7 +140,7 @@
     },
     {
       "date": "2026-02-02",
-      "title": "02/02 (화) 52일 후",
+      "title": "02/02 (화) 51일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -194,7 +194,7 @@
     },
     {
       "date": "2026-02-10",
-      "title": "02/10 (수) 60일 후",
+      "title": "02/10 (수) 59일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -206,7 +206,7 @@
     },
     {
       "date": "2026-02-16",
-      "title": "02/16 (화) 66일 후",
+      "title": "02/16 (화) 65일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -260,7 +260,7 @@
     },
     {
       "date": "2026-03-02",
-      "title": "03/02 (화) 80일 후",
+      "title": "03/02 (화) 79일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -326,7 +326,7 @@
     },
     {
       "date": "2026-03-10",
-      "title": "03/10 (수) 88일 후",
+      "title": "03/10 (수) 87일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -338,7 +338,7 @@
     },
     {
       "date": "2026-03-16",
-      "title": "03/16 (화) 94일 후",
+      "title": "03/16 (화) 93일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -392,7 +392,7 @@
     },
     {
       "date": "2026-03-30",
-      "title": "03/30 (화) 108일 후",
+      "title": "03/30 (화) 107일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -482,7 +482,7 @@
     },
     {
       "date": "2026-12-09",
-      "title": "제약해제결전 · 12/09 ~ 01/04 · 23 일 남음",
+      "title": "제약해제결전 · 12/09 ~ 01/04 · 22 일 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -500,7 +500,7 @@
     },
     {
       "date": "2026-12-13",
-      "title": "캠페인 · 12/11 ~ 12/13 · 내일 종료",
+      "title": "캠페인 · 12/11 ~ 12/13 · 10 시간 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -518,13 +518,13 @@
     },
     {
       "date": "2026-12-14",
-      "title": "캠페인 · 12/07 ~ 12/14 · 2 일 남음",
+      "title": "캠페인 · 12/07 ~ 12/14 · 내일 종료",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
     {
       "date": "2026-12-15",
-      "title": "12/15 (화) 3일 후",
+      "title": "12/15 (화) 2일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -536,7 +536,7 @@
     },
     {
       "date": "2026-12-18",
-      "title": "12/18 (금) 6일 후",
+      "title": "12/18 (금) 5일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -566,7 +566,7 @@
     },
     {
       "date": "2026-12-21",
-      "title": "12/21 (월) 9일 후",
+      "title": "12/21 (월) 8일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -590,7 +590,7 @@
     },
     {
       "date": "2026-12-22",
-      "title": "12/22 (화) 10일 후",
+      "title": "12/22 (화) 9일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -614,13 +614,13 @@
     },
     {
       "date": "2026-12-22",
-      "title": "이벤트 · 12/08 ~ 12/22 · 10 일 남음 · 보물찾기",
+      "title": "이벤트 · 12/08 ~ 12/22 · 9 일 남음 · 보물찾기",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
     {
       "date": "2026-12-28",
-      "title": "12/28 (월) 16일 후",
+      "title": "12/28 (월) 15일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -650,7 +650,7 @@
     },
     {
       "date": "2026-12-29",
-      "title": "12/29 (화) 17일 후",
+      "title": "12/29 (화) 16일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -873,6 +873,30 @@
       "dates": [
         "2026-11-26"
       ]
+    },
+    {
+      "title": "뉴비인데 10연차에 픽업 3개 떴는데 이거 리세 다시 해야 함?",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20070957&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
+      "title": "갤주 순방 일정",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487785",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
+      "title": "261213 김채원 인스타그램 업데이트",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487841",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
+      "title": "푸드트럭 마지막날 빅 이벤트!!",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=487800",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
     }
   ],
   "source_counts": {
@@ -885,7 +909,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-12T21:57:20+00:00",
+  "updatedAt": "2026-12-13T09:32:48+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
