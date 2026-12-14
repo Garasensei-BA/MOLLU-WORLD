@@ -4,12 +4,12 @@
     "mollulog": {
       "name": "몰루로그",
       "url": "https://mollulog.net/futures",
-      "count": 137
+      "count": 140
     },
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 7
+      "count": 5
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -506,7 +506,7 @@
     },
     {
       "date": "2026-12-14",
-      "title": "캠페인 · 12/07 ~ 12/14 · 18 시간 남음",
+      "title": "캠페인 · 12/07 ~ 12/14 · 4 시간 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -538,6 +538,24 @@
       "date": "2026-12-18",
       "title": "캠페인 · 12/14 ~ 12/18 · 확정",
       "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "공식 방송 · 12/19부터 · 확정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "블루아카 라이브! 선생님, 즐거운 연말 되세요♪ SP",
+      "url": "https://mollulog.net/lives/live-jp-202612",
       "source": "몰루로그"
     },
     {
@@ -869,20 +887,8 @@
       "dates": []
     },
     {
-      "title": "일섭 게헨나메인스 나왔을때 념글 보는데 개웃기네 ㅋㅋㅋ",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20075227&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
-      "title": "낼은 점검없네",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20075212&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
-      "title": "신인 1~6순위 스탯 (업데이트ver)",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488125",
+      "title": "261214 장원영 인스타그램 업데이트",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488591",
       "source": "블루 아카이브 갤러리",
       "dates": []
     }
@@ -897,7 +903,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-14T01:20:00+00:00",
+  "updatedAt": "2026-12-14T15:55:42+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
