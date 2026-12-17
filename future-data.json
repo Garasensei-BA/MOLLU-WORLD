@@ -9,7 +9,7 @@
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 3
+      "count": 4
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -843,6 +843,12 @@
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20025524&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
+    },
+    {
+      "title": "미래시 땡긴거때메 임유즈안뽑은애들이많은듯",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20098759&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
     }
   ],
   "source_counts": {
@@ -855,7 +861,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-17T03:31:19+00:00",
+  "updatedAt": "2026-12-17T10:31:12+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
