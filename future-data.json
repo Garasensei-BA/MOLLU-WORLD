@@ -9,7 +9,7 @@
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 4
+      "count": 5
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -845,8 +845,14 @@
       "dates": []
     },
     {
-      "title": "고윤정 인스타 업데이트",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490374",
+      "title": "하루만 기다리면 일섭 공방이",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20101136&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
+      "title": "일섭은 왜 10연 안 줌",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20101110&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     }
@@ -861,7 +867,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-17T16:55:22+00:00",
+  "updatedAt": "2026-12-17T20:59:25+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
