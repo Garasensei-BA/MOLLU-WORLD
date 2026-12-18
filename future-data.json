@@ -4,12 +4,12 @@
     "mollulog": {
       "name": "몰루로그",
       "url": "https://mollulog.net/futures",
-      "count": 134
+      "count": 137
     },
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 5
+      "count": 6
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -433,6 +433,24 @@
       "source": "몰루로그"
     },
     {
+      "date": "2026-05-06",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-06-08",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-07-04",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2026-10-28",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
@@ -500,7 +518,7 @@
     },
     {
       "date": "2026-12-18",
-      "title": "캠페인 · 12/14 ~ 12/18 · 14 시간 남음",
+      "title": "캠페인 · 12/14 ~ 12/18 · 7 시간 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -845,14 +863,20 @@
       "dates": []
     },
     {
-      "title": "어오 어제 총력전 첨해보고 골드라좋아했는대",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20102779&page=1",
+      "title": "미야꼬와의 크리스마스 일정...jpg",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20104917&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     },
     {
-      "title": "총력전 악셀 마렵네",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20102777&page=1",
+      "title": "돌마리 복각은 대체 언제하냔 말이다!!",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20104880&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
+      "title": "한섭에 수파티 복각이 오는구나",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20104878&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     }
@@ -867,7 +891,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-18T05:53:53+00:00",
+  "updatedAt": "2026-12-18T12:14:37+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
