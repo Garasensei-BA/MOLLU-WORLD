@@ -4,7 +4,7 @@
     "mollulog": {
       "name": "몰루로그",
       "url": "https://mollulog.net/futures",
-      "count": 134
+      "count": 131
     },
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
@@ -475,12 +475,6 @@
       "source": "몰루로그"
     },
     {
-      "date": "2026-12-14",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
       "date": "2026-12-15",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
@@ -488,19 +482,7 @@
     },
     {
       "date": "2026-12-18",
-      "title": "계정 경험치 보상량 2배",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-12-18",
       "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "캠페인 · 12/14 ~ 12/18 · 2 시간 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -530,7 +512,7 @@
     },
     {
       "date": "2026-12-20",
-      "title": "캠페인 · 12/18 ~ 12/20 · 확정",
+      "title": "캠페인 · 12/18 ~ 12/20 · 2 일 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -554,7 +536,7 @@
     },
     {
       "date": "2026-12-21",
-      "title": "캠페인 · 12/18 ~ 12/21 · 확정",
+      "title": "캠페인 · 12/18 ~ 12/21 · 3 일 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -845,8 +827,8 @@
       "dates": []
     },
     {
-      "title": "시로쿠로 대결전 택틱 찾아보는데 뭔가 이상하다?",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20106467&page=1",
+      "title": "261218 김민주 샤오홍슈 업데이트",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491118",
       "source": "블루 아카이브 갤러리",
       "dates": []
     }
@@ -861,7 +843,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-18T17:45:21+00:00",
+  "updatedAt": "2026-12-18T21:42:56+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
