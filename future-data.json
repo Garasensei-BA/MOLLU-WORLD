@@ -4,12 +4,12 @@
     "mollulog": {
       "name": "몰루로그",
       "url": "https://mollulog.net/futures",
-      "count": 131
+      "count": 158
     },
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 7
+      "count": 5
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -283,6 +283,12 @@
       "source": "몰루로그"
     },
     {
+      "date": "2026-03-05",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2026-03-08",
       "title": "대결전 · 03/02 ~ 03/08",
       "url": "https://mollulog.net/futures",
@@ -416,6 +422,12 @@
     },
     {
       "date": "2026-04-06",
+      "title": "ENGAGE! ~트리니티 숲에 숨겨진 수수께끼~",
+      "url": "https://mollulog.net/events/engage-trinity-forest",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-04-06",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
@@ -433,7 +445,115 @@
       "source": "몰루로그"
     },
     {
+      "date": "2026-04-07",
+      "title": "04/07 (수) 109일 후",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-04-07",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-04-13",
+      "title": "리콜렉트 모집",
+      "url": "https://mollulog.net/events/recollect-recruitment-3",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-04-13",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-04-19",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-04-19",
+      "title": "총력전 · 04/13 ~ 04/19",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-04-20",
+      "title": "04/20 (화) 122일 후",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-04-20",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-04-20",
+      "title": "이벤트 · 04/06 ~ 04/20",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-04-20",
+      "title": "픽업 모집 · 04/13 ~ 04/20",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-04-26",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-04-26",
+      "title": "종합전술시험 · 04/20 ~ 04/26",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-04-27",
+      "title": "04/27 (화) 129일 후",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-04-27",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-05-03",
+      "title": "대결전 · 04/27 ~ 05/03",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-05-03",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-05-03",
+      "title": "제약해제결전 · 04/07 ~ 05/03",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2026-05-04",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-05-05",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
@@ -800,6 +920,48 @@
     },
     {
       "date": "2027-04-06",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-04-07",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-04-13",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-04-19",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-04-20",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-04-26",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-04-27",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-05-03",
       "title": "메인 이벤트",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
@@ -827,26 +989,14 @@
       "dates": []
     },
     {
-      "title": "1년만에 총력전 돌리기엔 너무 일정이 빡세긴하내",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20118798&page=1",
+      "title": "현재 진행중 / 진행 예정 이벤트 모음글",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=12033833&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     },
     {
-      "title": "‼️일섭 공식 유튜브 구독자 백만 달성‼️",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20118784&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
-      "title": "근데 ㄹㅇ클쓰마스 이벤트 왜 안함",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20118774&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
-      "title": "261219 히토미 인스타그램 업데이트",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491458",
+      "title": "특파원) 메인이벤트 시작 전 좌석.. 이제 힘들어ㅠ 끼미히끼힝,,",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491548",
       "source": "블루 아카이브 갤러리",
       "dates": []
     }
@@ -861,7 +1011,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-19T12:45:16+00:00",
+  "updatedAt": "2026-12-19T17:29:20+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
