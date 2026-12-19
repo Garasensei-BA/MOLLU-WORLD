@@ -4,12 +4,12 @@
     "mollulog": {
       "name": "몰루로그",
       "url": "https://mollulog.net/futures",
-      "count": 132
+      "count": 131
     },
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 6
+      "count": 7
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -494,7 +494,7 @@
     },
     {
       "date": "2026-12-19",
-      "title": "공식 방송 · 12/19부터 · 확정",
+      "title": "공식 방송 · 12/19부터",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -502,12 +502,6 @@
       "date": "2026-12-19",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "블루아카 라이브! 선생님, 즐거운 연말 되세요♪ SP",
-      "url": "https://mollulog.net/lives/live-jp-202612",
       "source": "몰루로그"
     },
     {
@@ -577,12 +571,6 @@
       "source": "몰루로그"
     },
     {
-      "date": "2026-12-22",
-      "title": "종합전술시험 · 12/22부터 · 확정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
       "date": "2026-12-28",
       "title": "12/28 (월) 9일 후",
       "url": "https://mollulog.net/futures",
@@ -591,6 +579,12 @@
     {
       "date": "2026-12-28",
       "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "종합전술시험 · 12/22 ~ 12/28 · 확정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -833,20 +827,26 @@
       "dates": []
     },
     {
-      "title": "총력전 등등 이런데서 플레 언저리라도 가보는 스펙이 어느 정도여야 함?",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20108788&page=1",
+      "title": "1년만에 총력전 돌리기엔 너무 일정이 빡세긴하내",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20118798&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     },
     {
-      "title": "오늘 일섭 방송이라고?",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20108779&page=1",
+      "title": "‼️일섭 공식 유튜브 구독자 백만 달성‼️",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20118784&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     },
     {
-      "title": "우주섹터 발사 일정 정리 (지피티!!)",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491285",
+      "title": "근데 ㄹㅇ클쓰마스 이벤트 왜 안함",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20118774&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
+      "title": "261219 히토미 인스타그램 업데이트",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491458",
       "source": "블루 아카이브 갤러리",
       "dates": []
     }
@@ -861,7 +861,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-19T06:28:25+00:00",
+  "updatedAt": "2026-12-19T12:45:16+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
