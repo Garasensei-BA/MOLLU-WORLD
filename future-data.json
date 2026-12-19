@@ -4,12 +4,12 @@
     "mollulog": {
       "name": "몰루로그",
       "url": "https://mollulog.net/futures",
-      "count": 131
+      "count": 132
     },
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 3
+      "count": 6
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -433,6 +433,12 @@
       "source": "몰루로그"
     },
     {
+      "date": "2026-05-04",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2026-10-28",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
@@ -825,6 +831,24 @@
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20025524&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
+    },
+    {
+      "title": "총력전 등등 이런데서 플레 언저리라도 가보는 스펙이 어느 정도여야 함?",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20108788&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
+      "title": "오늘 일섭 방송이라고?",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20108779&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
+      "title": "우주섹터 발사 일정 정리 (지피티!!)",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491285",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
     }
   ],
   "source_counts": {
@@ -837,7 +861,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-19T01:03:48+00:00",
+  "updatedAt": "2026-12-19T06:28:25+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
