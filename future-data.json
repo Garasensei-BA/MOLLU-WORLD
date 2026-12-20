@@ -4,12 +4,12 @@
     "mollulog": {
       "name": "몰루로그",
       "url": "https://mollulog.net/futures",
-      "count": 158
+      "count": 157
     },
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 6
+      "count": 4
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -547,12 +547,6 @@
       "source": "몰루로그"
     },
     {
-      "date": "2026-05-04",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
       "date": "2026-05-05",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
@@ -632,7 +626,7 @@
     },
     {
       "date": "2026-12-20",
-      "title": "캠페인 · 12/18 ~ 12/20 · 11 시간 남음",
+      "title": "캠페인 · 12/18 ~ 12/20 · 4 시간 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -993,18 +987,6 @@
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=12033833&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
-    },
-    {
-      "title": "총력전 같은 점수여도 갱신이 되나요?",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20126595&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
-      "title": "루나틱 비나도 침수 못 한 한섭은 40048 안 해도",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20126576&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
     }
   ],
   "source_counts": {
@@ -1017,7 +999,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-20T08:43:49+00:00",
+  "updatedAt": "2026-12-20T15:07:32+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
