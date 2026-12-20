@@ -632,7 +632,7 @@
     },
     {
       "date": "2026-12-20",
-      "title": "캠페인 · 12/18 ~ 12/20 · 17 시간 남음",
+      "title": "캠페인 · 12/18 ~ 12/20 · 11 시간 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -995,14 +995,14 @@
       "dates": []
     },
     {
-      "title": "근데 진짜 이번 이벤트는 내부에서",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20124163&page=1",
+      "title": "총력전 같은 점수여도 갱신이 되나요?",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20126595&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     },
     {
-      "title": "6주년 페스 딜러는 분해 속성으로 나오겠지?",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20124135&page=1",
+      "title": "루나틱 비나도 침수 못 한 한섭은 40048 안 해도",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20126576&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     }
@@ -1017,7 +1017,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-20T02:21:18+00:00",
+  "updatedAt": "2026-12-20T08:43:49+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
