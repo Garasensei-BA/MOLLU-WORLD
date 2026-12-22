@@ -9,7 +9,7 @@
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 4
+      "count": 6
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -903,6 +903,12 @@
       "dates": []
     },
     {
+      "title": "개최중 이벤트, 총력·대결·제결전, 종전시 정보글 모음",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=16152255&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
       "title": "블루 아카이브 미래시 정보 [11/26]",
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=16393499&page=1",
       "source": "블루 아카이브 갤러리",
@@ -911,8 +917,14 @@
       ]
     },
     {
-      "title": "개최중 이벤트, 총력·대결·제결전, 종전시 정보글 모음",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=16152255&page=1",
+      "title": "일섭 스포) 게헨나컵 소식을 본 아비도스 재참가의 야망",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20143470&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
+      "title": "[대결전] 패배자의 시즌 40 시가지 KAITEN FX Mk.0 TL들",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20143452&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     }
@@ -927,7 +939,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-22T15:17:21+00:00",
+  "updatedAt": "2026-12-22T20:53:52+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
