@@ -4,12 +4,12 @@
     "mollulog": {
       "name": "몰루로그",
       "url": "https://mollulog.net/futures",
-      "count": 151
+      "count": 147
     },
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 7
+      "count": 5
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -553,12 +553,6 @@
       "source": "몰루로그"
     },
     {
-      "date": "2026-06-04",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
       "date": "2026-10-28",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
@@ -572,12 +566,6 @@
     },
     {
       "date": "2026-11-28",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-12-08",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
@@ -620,13 +608,7 @@
     },
     {
       "date": "2026-12-22",
-      "title": "12/22 (화) 오늘",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "메인 스토리 · 12/22 공개 · 확정",
+      "title": "메인 스토리 · 12/22 공개",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -638,13 +620,7 @@
     },
     {
       "date": "2026-12-22",
-      "title": "복각 이벤트 · 12/22 ~ 01/05 · 카드 게임 · 확정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "이벤트 · 12/08 ~ 12/22 · 2 시간 남음 · 보물찾기",
+      "title": "복각 이벤트 · 12/22 ~ 01/05 · 14 일 남음 · 카드 게임",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -662,7 +638,7 @@
     },
     {
       "date": "2026-12-28",
-      "title": "종합전술시험 · 12/22 ~ 12/28 · 확정",
+      "title": "종합전술시험 · 12/22 ~ 12/28 · 6 일 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -953,20 +929,8 @@
       "dates": []
     },
     {
-      "title": "일섭은 업뎃 목요일이었나",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20137310&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
-      "title": "여름하늘의 올드미스<<이거 맛도리이벤트임?",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20137282&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
-      "title": "총력전 순위 떴냐?",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20137281&page=1",
+      "title": "앤트로픽은 장기로드맵 포기",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493154",
       "source": "블루 아카이브 갤러리",
       "dates": []
     }
@@ -981,7 +945,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-22T00:48:17+00:00",
+  "updatedAt": "2026-12-22T07:23:56+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
