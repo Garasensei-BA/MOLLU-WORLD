@@ -4,12 +4,12 @@
     "mollulog": {
       "name": "몰루로그",
       "url": "https://mollulog.net/futures",
-      "count": 146
+      "count": 147
     },
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 6
+      "count": 4
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -553,6 +553,12 @@
       "source": "몰루로그"
     },
     {
+      "date": "2026-05-08",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2026-10-28",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
@@ -921,18 +927,6 @@
       "dates": [
         "2026-11-26"
       ]
-    },
-    {
-      "title": "정치적 중립을 지키겠다는 대학생들 (보이는 데로 업데이트)",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494324",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
-      "title": "홀리데이 업데이트 상세 안내",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494415",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
     }
   ],
   "source_counts": {
@@ -945,7 +939,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-24T07:30:14+00:00",
+  "updatedAt": "2026-12-24T15:05:53+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
