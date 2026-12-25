@@ -4,7 +4,7 @@
     "mollulog": {
       "name": "몰루로그",
       "url": "https://mollulog.net/futures",
-      "count": 146
+      "count": 169
     },
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
@@ -21,6 +21,12 @@
     {
       "date": "2026-01-02",
       "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-01-04",
+      "title": "01/04 (월) 10일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -55,6 +61,48 @@
       "source": "몰루로그"
     },
     {
+      "date": "2026-01-08",
+      "title": "01/08 (금) 14일 후",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-01-08",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-01-10",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-01-10",
+      "title": "캠페인 · 01/08 ~ 01/10 · 확정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-01-11",
+      "title": "01/11 (월) 17일 후",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-01-11",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-01-11",
+      "title": "캠페인 · 01/04 ~ 01/11 · 확정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2026-01-12",
       "title": "01/12 (화) 18일 후",
       "url": "https://mollulog.net/futures",
@@ -67,6 +115,30 @@
       "source": "몰루로그"
     },
     {
+      "date": "2026-01-15",
+      "title": "01/15 (금) 21일 후",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-01-15",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-01-17",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-01-17",
+      "title": "캠페인 · 01/15 ~ 01/17 · 확정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2026-01-18",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
@@ -74,7 +146,19 @@
     },
     {
       "date": "2026-01-18",
+      "title": "스케줄/학원교류회 보상량 2배",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-01-18",
       "title": "총력전 · 01/12 ~ 01/18",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-01-18",
+      "title": "캠페인 · 01/11 ~ 01/18 · 확정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -104,7 +188,19 @@
     },
     {
       "date": "2026-01-25",
+      "title": "임무(Normal) 보상량 2배",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-01-25",
       "title": "종합전술시험 · 01/19 ~ 01/25",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-01-25",
+      "title": "캠페인 · 01/18 ~ 01/25 · 확정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -129,6 +225,12 @@
     {
       "date": "2026-02-01",
       "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-02-01",
+      "title": "캠페인 · 01/25 ~ 02/01 · 확정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -159,6 +261,12 @@
     {
       "date": "2026-02-02",
       "title": "이벤트 상설화 · 02/02부터",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-02-04",
+      "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -703,7 +811,37 @@
       "source": "몰루로그"
     },
     {
+      "date": "2027-01-08",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-11",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-01-12",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-17",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
@@ -923,8 +1061,8 @@
       ]
     },
     {
-      "title": "일섭은 뭐없음???",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20158350&page=1",
+      "title": "6주년 페스행사 한달전이구나",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20160382&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     }
@@ -939,7 +1077,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-25T01:08:52+00:00",
+  "updatedAt": "2026-12-25T07:45:00+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
