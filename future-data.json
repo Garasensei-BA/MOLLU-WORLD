@@ -9,7 +9,7 @@
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 6
+      "count": 5
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -1055,14 +1055,8 @@
       ]
     },
     {
-      "title": "맘터 이벤트 내일이면 끝나는구나",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20164415&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
-      "title": "아카이브 모집 이거 뭐뽑음?",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20164405&page=1",
+      "title": "하드 2배 일정은 대체 언제 1주일로 돌아오냐",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20166233&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     }
@@ -1077,7 +1071,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-26T00:58:33+00:00",
+  "updatedAt": "2026-12-26T07:08:59+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
