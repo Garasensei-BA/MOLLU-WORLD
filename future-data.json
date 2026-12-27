@@ -9,7 +9,7 @@
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 4
+      "count": 10
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -1053,6 +1053,42 @@
       "dates": [
         "2026-11-26"
       ]
+    },
+    {
+      "title": "항상 말하지만 대결전과 총력전은 서로 이름이 바뀜",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20176081&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
+      "title": "내일부터 대결전이던데",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20176080&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
+      "title": "나 미래시 보는데",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20176063&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
+      "title": "현 일섭 정공전 어떤느낌인지 도움될까 싶어서 통계",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20176059&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
+      "title": "저도 미래시 가망 있는지 봐주세요",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20176049&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
+      "title": "난 리뷰이벤트 잇어도 절대 신청 안함",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496507",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
     }
   ],
   "source_counts": {
@@ -1065,7 +1101,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-27T16:37:07+00:00",
+  "updatedAt": "2026-12-27T21:00:46+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
