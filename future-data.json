@@ -9,7 +9,7 @@
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 10
+      "count": 7
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -26,7 +26,7 @@
     },
     {
       "date": "2026-01-04",
-      "title": "01/04 (월) 8일 후",
+      "title": "01/04 (월) 7일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -50,7 +50,7 @@
     },
     {
       "date": "2026-01-06",
-      "title": "01/06 (수) 10일 후",
+      "title": "01/06 (수) 9일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -62,7 +62,7 @@
     },
     {
       "date": "2026-01-08",
-      "title": "01/08 (금) 12일 후",
+      "title": "01/08 (금) 11일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -86,7 +86,7 @@
     },
     {
       "date": "2026-01-11",
-      "title": "01/11 (월) 15일 후",
+      "title": "01/11 (월) 14일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -104,7 +104,7 @@
     },
     {
       "date": "2026-01-12",
-      "title": "01/12 (화) 16일 후",
+      "title": "01/12 (화) 15일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -116,7 +116,7 @@
     },
     {
       "date": "2026-01-15",
-      "title": "01/15 (금) 19일 후",
+      "title": "01/15 (금) 18일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -206,7 +206,7 @@
     },
     {
       "date": "2026-01-26",
-      "title": "01/26 (화) 30일 후",
+      "title": "01/26 (화) 29일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -236,7 +236,7 @@
     },
     {
       "date": "2026-02-02",
-      "title": "02/02 (화) 37일 후",
+      "title": "02/02 (화) 36일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -290,7 +290,7 @@
     },
     {
       "date": "2026-02-10",
-      "title": "02/10 (수) 45일 후",
+      "title": "02/10 (수) 44일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -302,7 +302,7 @@
     },
     {
       "date": "2026-02-16",
-      "title": "02/16 (화) 51일 후",
+      "title": "02/16 (화) 50일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -356,7 +356,7 @@
     },
     {
       "date": "2026-03-02",
-      "title": "03/02 (화) 65일 후",
+      "title": "03/02 (화) 64일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -428,7 +428,7 @@
     },
     {
       "date": "2026-03-10",
-      "title": "03/10 (수) 73일 후",
+      "title": "03/10 (수) 72일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -440,7 +440,7 @@
     },
     {
       "date": "2026-03-16",
-      "title": "03/16 (화) 79일 후",
+      "title": "03/16 (화) 78일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -494,12 +494,18 @@
     },
     {
       "date": "2026-03-30",
-      "title": "03/30 (화) 93일 후",
+      "title": "03/30 (화) 92일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
     {
       "date": "2026-03-30",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-04-04",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
@@ -548,7 +554,7 @@
     },
     {
       "date": "2026-04-07",
-      "title": "04/07 (수) 101일 후",
+      "title": "04/07 (수) 100일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -584,7 +590,7 @@
     },
     {
       "date": "2026-04-20",
-      "title": "04/20 (화) 114일 후",
+      "title": "04/20 (화) 113일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -620,7 +626,7 @@
     },
     {
       "date": "2026-04-27",
-      "title": "04/27 (화) 121일 후",
+      "title": "04/27 (화) 120일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -680,7 +686,7 @@
     },
     {
       "date": "2026-12-09",
-      "title": "제약해제결전 · 12/09 ~ 01/04 · 8일 남음",
+      "title": "제약해제결전 · 12/09 ~ 01/04 · 7일 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -710,19 +716,13 @@
     },
     {
       "date": "2026-12-22",
-      "title": "복각 이벤트 · 12/22 ~ 01/05 · 9일 남음 · 카드 게임",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-12-27",
-      "title": "몰루로그 미래시 일정",
+      "title": "복각 이벤트 · 12/22 ~ 01/05 · 8일 남음 · 카드 게임",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
     {
       "date": "2026-12-28",
-      "title": "12/28 (월) 1일 후",
+      "title": "12/28 (월) 오늘",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -734,13 +734,13 @@
     },
     {
       "date": "2026-12-28",
-      "title": "종합전술시험 · 12/22 ~ 12/28 · 내일 종료",
+      "title": "종합전술시험 · 12/22 ~ 12/28 · 18시간 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
     {
       "date": "2026-12-28",
-      "title": "캠페인 · 12/21 ~ 12/28 · 내일 종료",
+      "title": "캠페인 · 12/21 ~ 12/28 · 18시간 남음",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -752,7 +752,7 @@
     },
     {
       "date": "2026-12-29",
-      "title": "12/29 (화) 2일 후",
+      "title": "12/29 (화) 1일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -1055,38 +1055,20 @@
       ]
     },
     {
-      "title": "항상 말하지만 대결전과 총력전은 서로 이름이 바뀜",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20176081&page=1",
+      "title": "카페메모리얼 처음 열릴 때만 해도 이벤트 팝업매장인 줄",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20176603&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     },
     {
-      "title": "내일부터 대결전이던데",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20176080&page=1",
+      "title": "지금 한섭 점검임?",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20176599&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     },
     {
-      "title": "나 미래시 보는데",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20176063&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
-      "title": "현 일섭 정공전 어떤느낌인지 도움될까 싶어서 통계",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20176059&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
-      "title": "저도 미래시 가망 있는지 봐주세요",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20176049&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
-      "title": "난 리뷰이벤트 잇어도 절대 신청 안함",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496507",
+      "title": "이벤트 미니겜 보상 많이받으려면 소탕 쓰는거 별로임?",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20176582&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     }
@@ -1101,7 +1083,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-27T21:00:46+00:00",
+  "updatedAt": "2026-12-28T01:21:26+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
