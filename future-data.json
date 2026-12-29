@@ -4,12 +4,12 @@
     "mollulog": {
       "name": "몰루로그",
       "url": "https://mollulog.net/futures",
-      "count": 162
+      "count": 163
     },
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
       "url": "https://gall.dcinside.com/mgallery/board/lists/?id=projectmx",
-      "count": 6
+      "count": 5
     },
     "nexon_forum": {
       "name": "블루 아카이브 공식 포럼",
@@ -655,6 +655,12 @@
       "source": "몰루로그"
     },
     {
+      "date": "2026-05-06",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2026-10-28",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
@@ -993,6 +999,12 @@
   ],
   "evidence": [
     {
+      "title": "개최중 이벤트, 총력·대결·제결전, 종전시 정보글 모음",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=16152255&page=1",
+      "source": "블루 아카이브 갤러리",
+      "dates": []
+    },
+    {
       "title": "현재 진행중 / 진행 예정 이벤트 모음글",
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=12033833&page=1",
       "source": "블루 아카이브 갤러리",
@@ -1013,20 +1025,8 @@
       ]
     },
     {
-      "title": "일섭 인연 100 버그 났는데?",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20184283&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
-      "title": "아니 올해 비나가 총력대결전 제일높네ㅋㅋ",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20184274&page=1",
-      "source": "블루 아카이브 갤러리",
-      "dates": []
-    },
-    {
-      "title": "늅이 대결전 인인인 했는데",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20184266&page=1",
+      "title": "미카가 일섭 계정 이전하라고 말해주네",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20186927&page=1",
       "source": "블루 아카이브 갤러리",
       "dates": []
     }
@@ -1041,7 +1041,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-29T02:50:45+00:00",
+  "updatedAt": "2026-12-29T10:36:17+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
