@@ -559,12 +559,6 @@
       "source": "몰루로그"
     },
     {
-      "date": "2026-04-09",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
       "date": "2026-04-13",
       "title": "리콜렉트 모집",
       "url": "https://mollulog.net/events/recollect-recruitment-3",
@@ -656,6 +650,12 @@
     },
     {
       "date": "2026-05-05",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2026-07-05",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
@@ -1014,7 +1014,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-30T05:35:25+00:00",
+  "updatedAt": "2026-12-30T13:08:47+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
