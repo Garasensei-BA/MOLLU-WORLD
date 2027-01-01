@@ -4,7 +4,7 @@
     "mollulog": {
       "name": "몰루로그",
       "url": "https://mollulog.net/futures",
-      "count": 162
+      "count": 128
     },
     "bluearchive_gallery": {
       "name": "블루 아카이브 갤러리",
@@ -19,649 +19,7 @@
   },
   "events": [
     {
-      "date": "2026-01-02",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-04",
-      "title": "01/04 (월) 4일 후",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-04",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-05",
-      "title": "It's our Engine! ~183호를 탈출하라!~",
-      "url": "https://mollulog.net/events/its-our-engine",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-05",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-06",
-      "title": "01/06 (수) 6일 후",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-06",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-08",
-      "title": "01/08 (금) 8일 후",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-08",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-10",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-10",
-      "title": "캠페인 · 01/08 ~ 01/10 · 확정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-11",
-      "title": "01/11 (월) 11일 후",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-11",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-11",
-      "title": "캠페인 · 01/04 ~ 01/11 · 확정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-12",
-      "title": "01/12 (화) 12일 후",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-12",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-15",
-      "title": "01/15 (금) 15일 후",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-15",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-17",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-17",
-      "title": "캠페인 · 01/15 ~ 01/17 · 확정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-18",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-18",
-      "title": "스케줄/학원교류회 보상량 2배",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-18",
-      "title": "총력전 · 01/12 ~ 01/18",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-18",
-      "title": "캠페인 · 01/11 ~ 01/18 · 확정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-19",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-19",
-      "title": "우리는 오컬트 연구회! ~학원의 불가사의와 고대 주문~",
-      "url": "https://mollulog.net/events/occult-club-rerun",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-19",
-      "title": "이벤트 · 01/05 ~ 01/19",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-25",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-25",
-      "title": "임무(Normal) 보상량 2배",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-25",
-      "title": "종합전술시험 · 01/19 ~ 01/25",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-25",
-      "title": "캠페인 · 01/18 ~ 01/25 · 확정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-26",
-      "title": "01/26 (화) 26일 후",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-01-26",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-01",
-      "title": "대결전 · 01/26 ~ 02/01",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-01",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-01",
-      "title": "캠페인 · 01/25 ~ 02/01 · 확정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-02",
-      "title": "02/02 (화) 33일 후",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-02",
-      "title": "메인 스토리 · 02/02 공개",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-02",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-02",
-      "title": "복각 이벤트 · 01/19 ~ 02/02",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-02",
-      "title": "이벤트 상설화 · 02/02부터",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-08",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-08",
-      "title": "제약해제결전 · 01/06 ~ 02/08",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-09",
-      "title": "Start Your Engines! ~183호여 영원하라!~",
-      "url": "https://mollulog.net/events/start-your-engines",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-09",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-10",
-      "title": "02/10 (수) 41일 후",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-10",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-16",
-      "title": "02/16 (화) 47일 후",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-16",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-22",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-22",
-      "title": "총력전 · 02/16 ~ 02/22",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-23",
-      "title": "누구를 위한 예술인가 ~위작과 미학의 행방~",
-      "url": "https://mollulog.net/events/art-for-someone-rerun",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-23",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-02-23",
-      "title": "이벤트 · 02/09 ~ 02/23",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-01",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-01",
-      "title": "종합전술시험 · 02/23 ~ 03/01",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-02",
-      "title": "03/02 (화) 61일 후",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-02",
-      "title": "모집 기간 · 02/23 ~ 03/02",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-02",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-02",
-      "title": "미니 스토리 · 03/02 공개",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-02",
-      "title": "이벤트 상설화 · 03/02부터",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-05",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-08",
-      "title": "대결전 · 03/02 ~ 03/08",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-08",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-08",
-      "title": "제약해제결전 · 02/10 ~ 03/08",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-09",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-09",
-      "title": "복각 이벤트 · 02/23 ~ 03/09 · 카드 뒤집기",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-09",
-      "title": "춤추는 예술 ~상아탑과 불청객~",
-      "url": "https://mollulog.net/events/art-on-strings",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-10",
-      "title": "03/10 (수) 69일 후",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-10",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-16",
-      "title": "03/16 (화) 75일 후",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-16",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-22",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-22",
-      "title": "총력전 · 03/16 ~ 03/22",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-23",
-      "title": "마법소녀 헤비캘리버 ~에라의 야망과 정의의 자격~",
-      "url": "https://mollulog.net/events/magical-heavy-caliber-rerun",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-23",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-23",
-      "title": "이벤트 · 03/09 ~ 03/23 · 보물찾기",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-29",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-29",
-      "title": "종합전술시험 · 03/23 ~ 03/29",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-30",
-      "title": "03/30 (화) 89일 후",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-03-30",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-05",
-      "title": "대결전 · 03/30 ~ 04/05",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-05",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-05",
-      "title": "제약해제결전 · 03/10 ~ 04/05",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-06",
-      "title": "ENGAGE! ~트리니티 숲에 숨겨진 수수께끼~",
-      "url": "https://mollulog.net/events/engage-trinity-forest",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-06",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-06",
-      "title": "미니 스토리 · 03/30 ~ 04/06",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-06",
-      "title": "복각 이벤트 · 03/23 ~ 04/06",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-07",
-      "title": "04/07 (수) 97일 후",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-07",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-13",
-      "title": "리콜렉트 모집",
-      "url": "https://mollulog.net/events/recollect-recruitment-3",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-13",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-19",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-19",
-      "title": "총력전 · 04/13 ~ 04/19",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-20",
-      "title": "04/20 (화) 110일 후",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-20",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-20",
-      "title": "이벤트 · 04/06 ~ 04/20",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-20",
-      "title": "픽업 모집 · 04/13 ~ 04/20",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-26",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-26",
-      "title": "종합전술시험 · 04/20 ~ 04/26",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-27",
-      "title": "04/27 (화) 117일 후",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-04-27",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-05-03",
-      "title": "대결전 · 04/27 ~ 05/03",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-05-03",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-05-03",
-      "title": "제약해제결전 · 04/07 ~ 05/03",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-05-05",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
       "date": "2026-10-28",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-11-02",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
@@ -685,26 +43,8 @@
       "source": "몰루로그"
     },
     {
-      "date": "2026-12-09",
-      "title": "제약해제결전 · 12/09 ~ 01/04 · 4일 남음",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "메인 스토리 · 12/22 공개",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
       "date": "2026-12-22",
       "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "복각 이벤트 · 12/22 ~ 01/05 · 5일 남음 · 카드 게임",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -715,38 +55,26 @@
       "source": "몰루로그"
     },
     {
-      "date": "2026-12-28",
-      "title": "캠페인 · 12/28 ~ 01/04 · 4일 남음",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "대결전 · 12/29 ~ 01/04 · 4일 남음",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
       "date": "2026-12-29",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
     {
-      "date": "2026-12-29",
-      "title": "미니 스토리 · 12/29 공개",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "이벤트 상설화 · 12/29부터",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-04",
+      "title": "01/04 (월) 3일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -758,13 +86,31 @@
     },
     {
       "date": "2027-01-05",
+      "title": "It's our Engine! ~183호를 탈출하라!~",
+      "url": "https://mollulog.net/events/its-our-engine",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-05",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
     {
       "date": "2027-01-06",
+      "title": "01/06 (수) 5일 후",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-06",
       "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-08",
+      "title": "01/08 (금) 7일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -781,14 +127,44 @@
       "source": "몰루로그"
     },
     {
+      "date": "2027-01-10",
+      "title": "캠페인 · 01/08 ~ 01/10 · 확정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-11",
+      "title": "01/11 (월) 10일 후",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-01-11",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
     {
+      "date": "2027-01-11",
+      "title": "캠페인 · 01/04 ~ 01/11 · 확정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-12",
+      "title": "01/12 (화) 11일 후",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-01-12",
       "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "01/15 (금) 14일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -805,8 +181,32 @@
       "source": "몰루로그"
     },
     {
+      "date": "2027-01-17",
+      "title": "캠페인 · 01/15 ~ 01/17 · 확정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-01-18",
       "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-18",
+      "title": "스케줄/학원교류회 보상량 2배",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-18",
+      "title": "총력전 · 01/12 ~ 01/18",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-18",
+      "title": "캠페인 · 01/11 ~ 01/18 · 확정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -817,8 +217,44 @@
       "source": "몰루로그"
     },
     {
+      "date": "2027-01-19",
+      "title": "우리는 오컬트 연구회! ~학원의 불가사의와 고대 주문~",
+      "url": "https://mollulog.net/events/occult-club-rerun",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-19",
+      "title": "이벤트 · 01/05 ~ 01/19",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-01-25",
       "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-25",
+      "title": "임무(Normal) 보상량 2배",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-25",
+      "title": "종합전술시험 · 01/19 ~ 01/25",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-25",
+      "title": "캠페인 · 01/18 ~ 01/25 · 확정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-01-26",
+      "title": "01/26 (화) 25일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -830,7 +266,31 @@
     },
     {
       "date": "2027-02-01",
+      "title": "대결전 · 01/26 ~ 02/01",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-02-01",
       "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-02-01",
+      "title": "캠페인 · 01/25 ~ 02/01 · 확정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-02-02",
+      "title": "02/02 (화) 32일 후",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-02-02",
+      "title": "메인 스토리 · 02/02 공개",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -841,9 +301,33 @@
       "source": "몰루로그"
     },
     {
+      "date": "2027-02-02",
+      "title": "복각 이벤트 · 01/19 ~ 02/02",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-02-02",
+      "title": "이벤트 상설화 · 02/02부터",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-02-08",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-02-08",
+      "title": "제약해제결전 · 01/06 ~ 02/08",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-02-09",
+      "title": "Start Your Engines! ~183호여 영원하라!~",
+      "url": "https://mollulog.net/events/start-your-engines",
       "source": "몰루로그"
     },
     {
@@ -854,7 +338,19 @@
     },
     {
       "date": "2027-02-10",
+      "title": "02/10 (수) 40일 후",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-02-10",
       "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-02-16",
+      "title": "02/16 (화) 46일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -871,8 +367,26 @@
       "source": "몰루로그"
     },
     {
+      "date": "2027-02-22",
+      "title": "총력전 · 02/16 ~ 02/22",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-02-23",
+      "title": "누구를 위한 예술인가 ~위작과 미학의 행방~",
+      "url": "https://mollulog.net/events/art-for-someone-rerun",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-02-23",
       "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-02-23",
+      "title": "이벤트 · 02/09 ~ 02/23",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -883,8 +397,50 @@
       "source": "몰루로그"
     },
     {
+      "date": "2027-03-01",
+      "title": "종합전술시험 · 02/23 ~ 03/01",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-03-02",
+      "title": "03/02 (화) 60일 후",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-03-02",
+      "title": "모집 기간 · 02/23 ~ 03/02",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-03-02",
       "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-03-02",
+      "title": "미니 스토리 · 03/02 공개",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-03-02",
+      "title": "이벤트 상설화 · 03/02부터",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-03-05",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-03-08",
+      "title": "대결전 · 03/02 ~ 03/08",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -895,14 +451,44 @@
       "source": "몰루로그"
     },
     {
+      "date": "2027-03-08",
+      "title": "제약해제결전 · 02/10 ~ 03/08",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-03-09",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
     {
+      "date": "2027-03-09",
+      "title": "복각 이벤트 · 02/23 ~ 03/09 · 카드 뒤집기",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-03-09",
+      "title": "춤추는 예술 ~상아탑과 불청객~",
+      "url": "https://mollulog.net/events/art-on-strings",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-03-10",
+      "title": "03/10 (수) 68일 후",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-03-10",
       "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-03-16",
+      "title": "03/16 (화) 74일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -919,14 +505,44 @@
       "source": "몰루로그"
     },
     {
+      "date": "2027-03-22",
+      "title": "총력전 · 03/16 ~ 03/22",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-03-23",
+      "title": "마법소녀 헤비캘리버 ~에라의 야망과 정의의 자격~",
+      "url": "https://mollulog.net/events/magical-heavy-caliber-rerun",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-03-23",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
     {
+      "date": "2027-03-23",
+      "title": "이벤트 · 03/09 ~ 03/23 · 보물찾기",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-03-29",
       "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-03-29",
+      "title": "종합전술시험 · 03/23 ~ 03/29",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-03-30",
+      "title": "03/30 (화) 88일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -938,8 +554,26 @@
     },
     {
       "date": "2027-04-05",
+      "title": "대결전 · 03/30 ~ 04/05",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-04-05",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-04-05",
+      "title": "제약해제결전 · 03/10 ~ 04/05",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-04-06",
+      "title": "ENGAGE! ~트리니티 숲에 숨겨진 수수께끼~",
+      "url": "https://mollulog.net/events/engage-trinity-forest",
       "source": "몰루로그"
     },
     {
@@ -949,9 +583,33 @@
       "source": "몰루로그"
     },
     {
+      "date": "2027-04-06",
+      "title": "미니 스토리 · 03/30 ~ 04/06",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-04-06",
+      "title": "복각 이벤트 · 03/23 ~ 04/06",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-04-07",
+      "title": "04/07 (수) 96일 후",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-04-07",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-04-13",
+      "title": "리콜렉트 모집",
+      "url": "https://mollulog.net/events/recollect-recruitment-3",
       "source": "몰루로그"
     },
     {
@@ -967,14 +625,50 @@
       "source": "몰루로그"
     },
     {
+      "date": "2027-04-19",
+      "title": "총력전 · 04/13 ~ 04/19",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-04-20",
+      "title": "04/20 (화) 109일 후",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-04-20",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
     {
+      "date": "2027-04-20",
+      "title": "이벤트 · 04/06 ~ 04/20",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-04-20",
+      "title": "픽업 모집 · 04/13 ~ 04/20",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-04-26",
       "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-04-26",
+      "title": "종합전술시험 · 04/20 ~ 04/26",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-04-27",
+      "title": "04/27 (화) 116일 후",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -986,7 +680,109 @@
     },
     {
       "date": "2027-05-03",
+      "title": "대결전 · 04/27 ~ 05/03",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-05-03",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-05-03",
+      "title": "제약해제결전 · 04/07 ~ 05/03",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-05-05",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-10-28",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-11-12",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-11-28",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-12-09",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-12-09",
+      "title": "제약해제결전 · 12/09 ~ 01/04 · 3일 남음",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-12-22",
+      "title": "메인 스토리 · 12/22 공개",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-12-22",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-12-22",
+      "title": "복각 이벤트 · 12/22 ~ 01/05 · 4일 남음 · 카드 게임",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-12-28",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-12-28",
+      "title": "캠페인 · 12/28 ~ 01/04 · 3일 남음",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-12-29",
+      "title": "대결전 · 12/29 ~ 01/04 · 3일 남음",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-12-29",
       "title": "메인 이벤트",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-12-29",
+      "title": "미니 스토리 · 12/29 공개",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
+      "date": "2027-12-29",
+      "title": "이벤트 상설화 · 12/29부터",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     }
@@ -1002,7 +798,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2026-12-31T22:11:58+00:00",
+  "updatedAt": "2027-01-01T02:52:43+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
