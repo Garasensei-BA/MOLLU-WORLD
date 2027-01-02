@@ -218,7 +218,7 @@
     },
     {
       "date": "2027-01-19",
-      "title": "이벤트 · 01/05 ~ 01/19",
+      "title": "이벤트 · 01/05 ~ 01/19 · 이벤트 스케줄",
       "url": "https://mollulog.net/futures",
       "source": "몰루로그"
     },
@@ -547,6 +547,12 @@
       "source": "몰루로그"
     },
     {
+      "date": "2027-04-02",
+      "title": "몰루로그 미래시 일정",
+      "url": "https://mollulog.net/futures",
+      "source": "몰루로그"
+    },
+    {
       "date": "2027-04-05",
       "title": "대결전 · 03/30 ~ 04/05",
       "url": "https://mollulog.net/futures",
@@ -697,12 +703,6 @@
       "source": "몰루로그"
     },
     {
-      "date": "2027-08-03",
-      "title": "몰루로그 미래시 일정",
-      "url": "https://mollulog.net/futures",
-      "source": "몰루로그"
-    },
-    {
       "date": "2027-10-28",
       "title": "몰루로그 미래시 일정",
       "url": "https://mollulog.net/futures",
@@ -798,7 +798,7 @@
     "latest_date": "2026-12-29",
     "updated_at": "2026-08-26T11:31:59+00:00"
   },
-  "updatedAt": "2027-01-02T00:30:51+00:00",
+  "updatedAt": "2027-01-02T07:06:36+00:00",
   "server": "KR",
   "defaultRangeMonths": 12,
   "supportedRangeMonths": [
